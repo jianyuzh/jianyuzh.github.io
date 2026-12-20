@@ -1,4 +1,7 @@
 payload:
+  # > Plaid
+  - DOMAIN-SUFFIX,plaid.com
+  
   # > Monzo
   - DOMAIN-SUFFIX,monzo.com
   - DOMAIN-SUFFIX,monzo-alt.net
