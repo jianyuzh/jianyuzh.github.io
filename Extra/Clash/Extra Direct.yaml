@@ -13,6 +13,10 @@ payload:
 
   # > Proxy Service
   - DOMAIN-SUFFIX,cdn.kineticbloom.org
+  - DOMAIN,dot.dler.io   ###Dler DNS
+  - DOMAIN,doh.dler.io   ###Dler DNS
+  - IP-CIDR,131.143.181.54/32,no-resolve   ###Dler DNS
+  - IP-CIDR6,2605:52c0:2:46f9:be24:11ff:fef1:d2f9/128,no-resolve   ###Dler DNS
 
   # > Nanoleaf
   - DOMAIN-SUFFIX,nanoleaf.me
